@@ -1,80 +1,50 @@
 # Abdulaziz AlBuraidi
 
-**Software Engineer | Full-Stack Development**
+**Software Engineer | .NET Backend Development | Full-Stack Development**
 
 Riyadh, Saudi Arabia
 
-Software Engineer focused on building secure, maintainable, and scalable web applications using modern .NET technologies and React.
+I build web application backends with C#, ASP.NET Core and relational databases. My focus is on maintainable APIs, authentication, business workflows and practical software engineering. I am expanding my frontend skills with React and TypeScript.
 
-My background includes application development, enterprise systems, ERP customization, and XR development.
+## Featured projects
 
-## Technical Stack
+| Project | Engineering focus | Status |
+| --- | --- | --- |
+| [ClinicFlow](https://github.com/Abdulaziz-Tariq-AlBuraidi/ClinicFlow) | REST APIs, Identity, JWT, EF Core, validation and appointment workflows | Backend foundation implemented |
+| [CoopPlayer](https://github.com/Abdulaziz-Tariq-AlBuraidi/CoopPlayer) | Product requirements, domain modeling, database design and API contracts | System design |
 
-**Backend**
+### [ClinicFlow — Clinic Management API](https://github.com/Abdulaziz-Tariq-AlBuraidi/ClinicFlow)
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-333333?style=flat-square)
+A portfolio project developed from ASP.NET Core training at Tuwaiq Academy and extended with additional backend workflows.
 
-**Frontend — Currently Developing**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases**
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
-
-## Featured Projects
-
-### ClinicFlow — Clinic Management System
-
-A full-stack project under development, built to apply and expand upon the knowledge acquired during the ASP.NET Core Web API program at Tuwaiq Academy.
-
-- RESTful API development
-- Appointment scheduling and management
-- Staff account management
-- Entity Framework Core and relational databases
+- Appointment and staff-account management
 - JWT authentication and role-based authorization
-- React and TypeScript frontend planned
+- EF Core relationships, migrations, filtering and pagination
+- OpenAPI documentation and manual API request collection
 
-**Status:** In Development
+[Project documentation and local setup](https://github.com/Abdulaziz-Tariq-AlBuraidi/ClinicFlow#readme)
 
-### [CoopPlayer](https://github.com/Abdulaziz-Tariq-AlBuraidi/CoopPlayer) — Gaming Matchmaking Platform
+### [CoopPlayer — Cooperative Gaming Platform](https://github.com/Abdulaziz-Tariq-AlBuraidi/CoopPlayer)
 
-A SaaS project designed to help gamers discover compatible teammates and organize cooperative gaming sessions.
+An independently conceived SaaS product addressing unreliable participation and scheduling in cooperative gaming. Current work focuses on MVP requirements, domain models, database schema and API design. Implementation is planned.
 
-- Product design and system architecture
-- Player matchmaking and session scheduling
-- Structured cooperative gaming experiences
+[Product and system design documentation](https://github.com/Abdulaziz-Tariq-AlBuraidi/CoopPlayer#readme)
 
-**Status:** In Development
+## Technical focus
 
-## Currently Developing
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, REST APIs, EF Core |
+| Databases | SQL, SQLite |
+| Tools | Git, GitHub, Visual Studio, VS Code, OpenAPI |
+| Currently developing | React, TypeScript, automated testing, Docker and cloud deployment |
 
-- Full-stack development with .NET and React
-- Software architecture and system design
-- Automated testing and cloud deployment
+## Background
 
-## Education
+Bachelor's degree in Software Engineering — Al Yamamah University.
 
-**Bachelor's Degree in Software Engineering**  
-Al Yamamah University
+Professional background in application development and XR software development.
 
-## Connect with Me
+## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulaziz-buraidi)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Abdulaziz-Tariq-AlBuraidi)
+[LinkedIn](https://www.linkedin.com/in/abdulaziz-buraidi) · [GitHub](https://github.com/Abdulaziz-Tariq-AlBuraidi)
